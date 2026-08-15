@@ -1,9 +1,11 @@
+
+
 # mpvue-html-electron-typescript-starter
 
 ## Features：
 
 - 使用 `TypeScript`（感谢 [@WingGao](https://github.com/WingGao)）[mpvue-ts-demo](https://github.com/WingGao/mpvue-ts-demo)
-- 集成 `mpvue-router-patch` （感谢 [@F-loat](https://github.com/F-loat])）[mpvue-router-patch](https://github.com/F-loat/mpvue-router-patch)，支持以 `vue-router` 的官方 Router 写法书写路由配置
+- 集成 `mpvue-router-patch` （感谢 [@F-loat](https://github.com/F-loat)）[mpvue-router-patch](https://github.com/F-loat/mpvue-router-patch)，支持以 `vue-router` 的官方 Router 写法书写路由配置
 - 集成 `wxp`，支持以 Promise async await 书写 小程序回调 API
 - 支持直接打包输出为 小程序 与 HTML、支持热更新
 - 支持相对路径，打包后的 HTML 可以放置在服务器的任意位置
